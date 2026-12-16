@@ -1,0 +1,8 @@
+# created when train.ipynb runs (model weights, metrics, figures; executed copy)
+results/
+train_executed.ipynb
+
+# Python / Jupyter / macOS clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
